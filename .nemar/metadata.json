@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "s500-literature-164: Face-selective SEEG across the ventral occipito-temporal cortex in 140 participants, fast periodic visual stimulation (Jacques et al., 2025) (derivative)",
-  "description": "Stereo-EEG (SEEG) recordings from 140 patients with refractory epilepsy undergoing presurgical evaluation, collected during fast periodic visual stimulation. Natural object images were presented at 6 Hz with a face every fifth image (1.2 Hz) to measure face-selective responses across the ventral occipito-temporal cortex. The derivative release contains the authors' minimally preprocessed Letswave sequences repackaged in BrainVision format, with Talairach electrode coordinates and anatomical labels.",
-  "methods_description": "Intracerebral recordings were acquired with Micromed systems at 256, 500 or 512 Hz during fast periodic visual stimulation (objects at 6 Hz, faces every 5th image). Recordings were imported in Letswave 5, segmented into stimulation sequences (2 s before onset to 2 s after the end) and merged per participant. Contact positions are given in Talairach space with anatomical labels.",
+  "description": "Stereo-EEG (SEEG) recordings from 140 patients with refractory epilepsy undergoing presurgical evaluation at the University Hospital of Nancy, who viewed fast periodic visual stimulation of natural object images at 6 Hz with a face every fifth image (1.2 Hz). The derivative release contains the authors' minimally preprocessed Letswave sequences repackaged in BIDS (BrainVision), with Talairach electrode coordinates and anatomical labels. It supports study of face-selective responses across the ventral occipito-temporal cortex.",
+  "methods_description": "SEEG was recorded with Micromed systems at 256, 500 or 512 Hz during fast periodic visual stimulation (objects at 6 Hz, faces every 5th image). Recordings were imported in Letswave 5, segmented into stimulation sequences (2 s before onset to 2 s after the end) and merged per participant. Electrode contacts carry Talairach coordinates and anatomical labels.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -38,7 +38,7 @@
       "term": "SEEG"
     },
     {
-      "term": "intracerebral EEG"
+      "term": "intracerebral recordings"
     },
     {
       "term": "face recognition"
@@ -47,15 +47,15 @@
       "term": "fast periodic visual stimulation"
     },
     {
+      "term": "frequency tagging"
+    },
+    {
       "term": "ventral occipito-temporal cortex"
     },
     {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "frequency tagging"
     }
   ],
   "related_identifiers": [
@@ -99,8 +99,7 @@
     ".tsv",
     ".txt",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "b4526da8ec788248e5246f29ece2b69ff5ff657e7d9e48de79f82b92c276e459"
+  "source_hash": "6d21b3fc45f92840eb34e8b705de0dff8246545aebb1b65cae23f9d90b8545a8"
 }
