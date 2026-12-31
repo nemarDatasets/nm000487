@@ -1,8 +1,6 @@
 1.0.4 2026-10-30
 
-  - README: the published text is kept unchanged; a section added on the likely participant overlap with nm000403
-    (3 identical SEEG contact lists, 7 near matches plus 1 weaker; evidence in
-    code/fix-20261030_overlap_nm000403.txt).
+  - README: the published text is kept unchanged; a section added on the likely participant overlap with nm000403.
   - Version 1.0.4 also contains the 1.0.3 events rework below, which was never released on its own: all 140
     events.tsv files are rewritten (177,372 rows removed, 452 sequence_start rows added). So that no published row
     is lost, the 140 events.tsv files of version 1.0.2 are kept byte for byte at the same relative path under
